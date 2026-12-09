@@ -43,3 +43,28 @@ dialog::backdrop { background: #000c; }
 .photos img { width: min(100%, 20rem); height: auto; align-self: start; }
 details { margin-block: .75rem; }
 summary { cursor: pointer; }
+
+@media (min-width: 52rem) {
+  .explorer {
+    display: flow-root;
+  }
+
+  .explorer > :first-child {
+    float: left;
+    width: 45%;
+    margin: 0 1.25rem .75rem 0;
+  }
+
+  .gallery {
+    display: block;
+  }
+
+  .gallery .card {
+    display: inline-grid;
+    box-sizing: border-box;
+    width: calc(25% - .75rem);
+    margin: 0 .75rem .75rem 0;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+}
