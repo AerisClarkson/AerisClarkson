@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Aeris Clarkson | Avian Movement Ecology</title>
-  <meta name="description" content="Aeris Clarkson studies American Oystercatcher movement, hummingbird demography, and bird banding at Texas A&amp;M University.">
+  <meta name="description" content="Aeris Clarkson studies winter movements of American Oystercatchers and hummingbird migration and demography at Texas A&amp;M University.">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -18,8 +18,6 @@
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -32,134 +30,222 @@
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
   <style>
-    .hero:before {
-      background: linear-gradient(90deg, rgba(10, 23, 25, .82), rgba(10, 23, 25, .48));
+    :root {
+      --heading-color: #1b3834;
+      --accent-color: #25675c;
     }
 
-    .hero .container {
-      padding-inline: clamp(1.25rem, 5vw, 5rem);
+    .portfolio-container {
+      max-width: 72rem;
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 3rem);
     }
 
-    .hero .hero-intro {
-      max-width: 33rem;
-      font-size: clamp(1.05rem, 2vw, 1.35rem);
-      margin: 1rem 0 1.5rem;
+    .site-header {
+      background: #fff;
+      border-bottom: 1px solid #dde6e2;
     }
 
-    .hero .btn {
-      background: #f3dfb0;
-      color: #162928;
+    .site-header .portfolio-container,
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .5rem 1.5rem;
+    }
+
+    .site-header .portfolio-container {
+      justify-content: space-between;
+      padding-block: .9rem;
+    }
+
+    .site-brand {
+      color: var(--heading-color);
+      font-weight: 700;
+      font-size: 1.125rem;
+    }
+
+    .site-nav a {
+      padding-block: .35rem;
+    }
+
+    .intro {
+      background: #eef4ef;
+      padding-block: clamp(2rem, 5vw, 4rem);
+    }
+
+    .intro h1 {
+      font-size: clamp(2.4rem, 6vw, 4.75rem);
+      font-weight: 700;
+      letter-spacing: -.045em;
+      margin-bottom: .5rem;
+    }
+
+    .intro-subtitle {
+      color: var(--accent-color);
+      font-size: 1.2rem;
       font-weight: 600;
     }
 
-    .hero .btn:hover,
-    .hero .btn:focus-visible {
-      background: #fff2d2;
+    .intro-summary {
+      max-width: 34rem;
+      font-size: 1.125rem;
     }
 
-    .project-photo {
+    .research-button {
+      background: var(--accent-color);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .research-button:hover,
+    .research-button:focus-visible {
+      background: #1b3834;
+      color: #fff;
+    }
+
+    .field-photo {
+      display: block;
       width: 100%;
-      max-height: 26rem;
+      height: auto;
+      border-radius: .75rem;
+    }
+
+    .intro-photo {
+      aspect-ratio: 5 / 4;
       object-fit: cover;
+      object-position: center 40%;
+    }
+
+    .portfolio-section {
+      padding-block: clamp(2rem, 5vw, 4rem);
+    }
+
+    .featured-project {
+      background: #f2f6f3;
+      border-inline-start: .25rem solid var(--accent-color);
       border-radius: .5rem;
+      padding: clamp(1.25rem, 4vw, 2.5rem);
     }
 
-    .research-topics {
-      border-top: 1px solid #d8e4e6;
-      margin-top: 2.5rem;
-      padding-top: 2rem;
+    .featured-project p,
+    .about-copy {
+      max-width: 68ch;
     }
 
-    .header-toggle {
-      border: 0;
+    .related-project {
+      border: 1px solid #dde6e2;
+      border-radius: .5rem;
+      padding: clamp(1rem, 3vw, 1.5rem);
+      height: 100%;
+    }
+
+    .related-project h3 {
+      font-size: 1.3rem;
+    }
+
+    .about-photo {
+      max-height: 18rem;
+      object-fit: cover;
+    }
+
+    .site-nav a,
+    main a:not(.btn) {
+      text-decoration: underline;
+      text-underline-offset: .2em;
     }
   </style>
 </head>
 
 <body class="index-page">
-
-  <header id="header" class="header dark-background d-flex flex-column">
-    <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Toggle navigation" aria-controls="navmenu" aria-expanded="false"></button>
-
-    <div class="profile-img">
-      <img src="assets/img/Aeris_SWTH.jpg" alt="" class="img-fluid rounded-circle">
+  <header class="site-header">
+    <div class="portfolio-container">
+      <a href="#home" class="site-brand">Aeris Clarkson</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-
-    <a href="#hero" class="logo d-flex align-items-center justify-content-center">
-      <span class="sitename h1 mb-0">Aeris Clarkson</span>
-    </a>
-
-    <nav id="navmenu" class="navmenu" aria-label="Main navigation">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon" aria-hidden="true"></i>Home</a></li>
-        <li><a href="#research"><i class="bi bi-binoculars navicon" aria-hidden="true"></i>Research</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon" aria-hidden="true"></i>About</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i>Contact</a></li>
-      </ul>
-    </nav>
   </header>
 
-  <main class="main">
-    <section id="hero" class="hero section dark-background">
-      <img src="assets/img/Aeris_BWHA.jpg" alt="" fetchpriority="high">
-      <div class="container">
-        <h1 class="display-3 fw-bold">Aeris Clarkson</h1>
-        <p>Avian movement ecology</p>
-        <p class="hero-intro">I study how birds use space across the daily and annual cycles, from breeding shorebirds on the Texas coast to migratory and wintering hummingbirds.</p>
-        <a class="btn px-4 py-2" href="#research">Explore my research</a>
-      </div>
-    </section>
-
-    <section id="research" class="section">
-      <div class="container section-title">
-        <h2>Research</h2>
-      </div>
-      <div class="container">
-        <article class="row align-items-center gy-4 gx-lg-5">
-          <div class="col-lg-5">
-            <img src="assets/img/Aeris_AMOY.JPG" alt="Aeris Clarkson during American Oystercatcher fieldwork" class="project-photo" loading="lazy" width="2801" height="2700">
+  <main id="home">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="portfolio-container">
+        <div class="row align-items-center gy-4 gx-lg-5">
+          <div class="col-md-7">
+            <h1 id="intro-title">Aeris Clarkson</h1>
+            <p class="intro-subtitle">Avian movement ecology · Texas A&amp;M University</p>
+            <p class="intro-summary">I study how birds move and use space across the annual cycle. My master’s research uses GPS tracking to follow American Oystercatchers through the winter along the Texas coast.</p>
+            <a class="btn research-button px-4 py-2" href="#research">Explore my research</a>
           </div>
-          <div class="col-lg-7">
-            <h3>Day and night on the Texas coast</h3>
-            <p>My master’s thesis asks how breeding American Oystercatchers use space during the day and at night. I use GPS tracking and movement models to estimate home ranges, measure how much daytime and nighttime areas overlap, and compare those patterns across individuals.</p>
-            <p>Tracking birds after dark helps identify areas that daytime surveys could miss and gives managers places to focus follow-up surveys.</p>
-            <p class="mb-0"><a href="https://wilsonsociety.org/awards/student-presentation-awards/lynds-jones-prize/">2026 Lynds Jones Prize for best student poster</a></p>
+          <div class="col-md-5">
+            <img src="assets/img/Aeris_AMOY.JPG" alt="Aeris Clarkson during American Oystercatcher fieldwork" class="field-photo intro-photo" fetchpriority="high" width="2801" height="2700">
           </div>
-        </article>
-
-        <div class="row gy-4 gx-lg-5 research-topics">
-          <article class="col-lg-6">
-            <h3>Hummingbird migration and wintering ecology</h3>
-            <p>I use banding records to study when Ruby-throated Hummingbirds pass through Gulf Coast sites in fall and how the age and sex composition of wintering Rufous Hummingbirds varies across the eastern United States.</p>
-            <a href="https://artsci.tamu.edu/biology/updates/beyond-the-backyard.html">Read about the Rufous Hummingbird study</a>
-          </article>
-
-          <article class="col-lg-6">
-            <h3>Easterwood Banding Station</h3>
-            <p>I coordinate bird banding at Texas A&amp;M’s Ecology &amp; Natural Resources Teaching Area. We use capture and recapture records to study how long birds stay at the site and which individuals return. I also train students in field methods and mentor their independent projects.</p>
-            <a href="https://butlerbirdlab.github.io/">Visit the Butler Avian Ecology Lab</a>
-          </article>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section light-background">
-      <div class="container section-title">
-        <h2>About</h2>
-        <p>I’m a master’s student in the Butler Avian Ecology Lab at Texas A&amp;M University. I combine fieldwork, including bird banding and GPS tagging, with spatial analysis to understand how individual birds differ in their movements. Before my master’s, I led a Monitoring Avian Productivity and Survivorship (MAPS) field crew in Yosemite.</p>
+    <section id="research" class="portfolio-section" aria-labelledby="research-title">
+      <div class="portfolio-container">
+        <h2 id="research-title" class="mb-4">Research</h2>
+        <article class="featured-project mb-4">
+          <h3>Winter movements of American Oystercatchers</h3>
+          <p class="mb-0">Where do American Oystercatchers go after breeding, and which areas do they use through the winter? I use GPS transmitters to follow individual birds along the Texas coast and compare how their movements and space use vary. These tracks can help identify wintering areas for future monitoring and conservation.</p>
+        </article>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <article class="related-project">
+              <h3>Day and night during the breeding season</h3>
+              <p>I also use GPS tracking to compare daytime and nighttime home ranges of breeding American Oystercatchers and to see how that overlap varies among individuals.</p>
+              <a href="https://wilsonsociety.org/awards/student-presentation-awards/lynds-jones-prize/">2026 Lynds Jones Prize</a>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="related-project">
+              <h3>Hummingbird migration and wintering ecology</h3>
+              <p>I use banding records to study when Ruby-throated Hummingbirds pass through Gulf Coast sites in fall and how the age and sex composition of wintering Rufous Hummingbirds varies across the eastern United States.</p>
+              <a href="https://artsci.tamu.edu/biology/updates/beyond-the-backyard.html">Read about the Rufous Hummingbird study</a>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="related-project">
+              <h3>Easterwood Banding Station</h3>
+              <p>I coordinate bird banding at Texas A&amp;M’s Ecology &amp; Natural Resources Teaching Area. We use capture and recapture records to study how long birds stay and which individuals return. I also train students in field methods and mentor their research projects.</p>
+              <a href="https://butlerbirdlab.github.io/banding-station.html">Visit the Easterwood Banding Station</a>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="container section-title">
-        <h2>Contact</h2>
-        <p><a href="mailto:aerisclarkson@tamu.edu">aerisclarkson@tamu.edu</a></p>
+    <section id="about" class="portfolio-section light-background" aria-labelledby="about-title">
+      <div class="portfolio-container">
+        <div class="row align-items-center gy-4 gx-lg-5">
+          <div class="col-md-8">
+            <h2 id="about-title">About</h2>
+            <p class="about-copy mb-0">I’m a master’s student in the Butler Avian Ecology Lab at Texas A&amp;M University. I combine bird banding and GPS tagging with spatial analysis to study how individual birds differ in their movements. Before my master’s, I led a Monitoring Avian Productivity and Survivorship (MAPS) field crew in Yosemite.</p>
+          </div>
+          <div class="col-md-4">
+            <img src="assets/img/Aeris_BWHA.jpg" alt="Aeris Clarkson holding a hawk" class="field-photo about-photo" loading="lazy" width="4032" height="3024">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="portfolio-section" aria-labelledby="contact-title">
+      <div class="portfolio-container">
+        <h2 id="contact-title">Contact</h2>
+        <p class="mb-0"><a href="mailto:aerisclarkson@tamu.edu">aerisclarkson@tamu.edu</a></p>
       </div>
     </section>
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-    <div class="container">
+  <footer class="footer light-background">
+    <div class="portfolio-container">
       <div class="copyright text-center">
         <p>© Aeris Clarkson</p>
       </div>
@@ -168,21 +254,6 @@
       </div>
     </div>
   </footer>
-
-  <a href="#hero" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
-
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/js/main.js"></script>
-  <script>
-    const menuToggle = document.querySelector('.header-toggle');
-    const siteHeader = document.querySelector('#header');
-
-    new MutationObserver(() => {
-      menuToggle.setAttribute('aria-expanded', siteHeader.classList.contains('header-show'));
-    }).observe(siteHeader, { attributes: true, attributeFilter: ['class'] });
-  </script>
 </body>
 
 </html>
