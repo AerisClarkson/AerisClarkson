@@ -1,74 +1,188 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <title>Phoenix editor</title>
-        <link rel="stylesheet" href="styles.css" />
-        <script src="script.js"></script>
-    </head>
 
-    <body onload="onPageLoaded()">
-        <img id="starsLeft" alt="stars" src="images/stars-left.svg" />
-        <div id="mainDiv">
-            <img id="logo" alt="logo" src="images/phoenix-logo.svg" />
-            <div id="MainText">
-                <h1>Phoenix Code</h1>
-                <span>Click here to locate this &lt;span&gt; in the HTML file<br /></span><br />
-            </div>
-            <div class="video-container">
-                <a
-                    href="https://www.youtube.com/watch?feature=player_embedded&v=Jkg3nAZ6vF8"
-                    target="_blank"
-                    title="Phoenix YouTube Channel">
-                    <img
-                        src="images/youtube_video.png"
-                        alt="Phoenix Code on YouTube"
-                        title="Phoenix Code on YouTube"
-                        style="max-width: 320px" />
-                </a>
-                <svg class="play-button" viewBox="0 0 200 200" alt="Play video">
-                    <circle cx="100" cy="100" r="90" fill="#333" fill-opacity="0.6" />
-                    <polygon points="70, 55 70, 145 145, 100" fill="white" />
-                </svg>
-            </div>
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Aeris Clarkson | Avian Movement Ecology</title>
+  <meta name="description" content="Aeris Clarkson studies American Oystercatcher movement, hummingbird demography, and bird banding at Texas A&amp;M University.">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: iPortfolio
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+  * Updated: Jun 29 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <style>
+    .hero:before {
+      background: linear-gradient(90deg, rgba(10, 23, 25, .82), rgba(10, 23, 25, .48));
+    }
+
+    .hero .container {
+      padding-inline: clamp(1.25rem, 5vw, 5rem);
+    }
+
+    .hero .hero-intro {
+      max-width: 33rem;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      margin: 1rem 0 1.5rem;
+    }
+
+    .hero .btn {
+      background: #f3dfb0;
+      color: #162928;
+      font-weight: 600;
+    }
+
+    .hero .btn:hover,
+    .hero .btn:focus-visible {
+      background: #fff2d2;
+    }
+
+    .project-photo {
+      width: 100%;
+      max-height: 26rem;
+      object-fit: cover;
+      border-radius: .5rem;
+    }
+
+    .research-topics {
+      border-top: 1px solid #d8e4e6;
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+    }
+
+    .header-toggle {
+      border: 0;
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Toggle navigation" aria-controls="navmenu" aria-expanded="false"></button>
+
+    <div class="profile-img">
+      <img src="assets/img/Aeris_SWTH.jpg" alt="" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="#hero" class="logo d-flex align-items-center justify-content-center">
+      <span class="sitename h1 mb-0">Aeris Clarkson</span>
+    </a>
+
+    <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon" aria-hidden="true"></i>Home</a></li>
+        <li><a href="#research"><i class="bi bi-binoculars navicon" aria-hidden="true"></i>Research</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon" aria-hidden="true"></i>About</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section id="hero" class="hero section dark-background">
+      <img src="assets/img/Aeris_BWHA.jpg" alt="" fetchpriority="high">
+      <div class="container">
+        <h1 class="display-3 fw-bold">Aeris Clarkson</h1>
+        <p>Avian movement ecology</p>
+        <p class="hero-intro">I study how birds use space across the daily and annual cycles, from breeding shorebirds on the Texas coast to migratory and wintering hummingbirds.</p>
+        <a class="btn px-4 py-2" href="#research">Explore my research</a>
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="container section-title">
+        <h2>Research</h2>
+      </div>
+      <div class="container">
+        <article class="row align-items-center gy-4 gx-lg-5">
+          <div class="col-lg-5">
+            <img src="assets/img/Aeris_AMOY.JPG" alt="Aeris Clarkson during American Oystercatcher fieldwork" class="project-photo" loading="lazy" width="2801" height="2700">
+          </div>
+          <div class="col-lg-7">
+            <h3>Day and night on the Texas coast</h3>
+            <p>My master’s thesis asks how breeding American Oystercatchers use space during the day and at night. I use GPS tracking and movement models to estimate home ranges, measure how much daytime and nighttime areas overlap, and compare those patterns across individuals.</p>
+            <p>Tracking birds after dark helps identify areas that daytime surveys could miss and gives managers places to focus follow-up surveys.</p>
+            <p class="mb-0"><a href="https://wilsonsociety.org/awards/student-presentation-awards/lynds-jones-prize/">2026 Lynds Jones Prize for best student poster</a></p>
+          </div>
+        </article>
+
+        <div class="row gy-4 gx-lg-5 research-topics">
+          <article class="col-lg-6">
+            <h3>Hummingbird migration and wintering ecology</h3>
+            <p>I use banding records to study when Ruby-throated Hummingbirds pass through Gulf Coast sites in fall and how the age and sex composition of wintering Rufous Hummingbirds varies across the eastern United States.</p>
+            <a href="https://artsci.tamu.edu/biology/updates/beyond-the-backyard.html">Read about the Rufous Hummingbird study</a>
+          </article>
+
+          <article class="col-lg-6">
+            <h3>Easterwood Banding Station</h3>
+            <p>I coordinate bird banding at Texas A&amp;M’s Ecology &amp; Natural Resources Teaching Area. We use capture and recapture records to study how long birds stay at the site and which individuals return. I also train students in field methods and mentor their independent projects.</p>
+            <a href="https://butlerbirdlab.github.io/">Visit the Butler Avian Ecology Lab</a>
+          </article>
         </div>
-        <img id="cloudLeftTop" alt="cloud" src="images/vector-top-left.png" />
-        <img id="cloudBottomRight" alt="cloud" src="images/vector-bottom-right.png" />
-        <img id="starsRight" alt="stars" src="images/stars-right.svg" />
-        <img
-            class="clouds"
-            alt="cloud"
-            style="z-index: 3; transform: translate(0px, -1.55909px)"
-            src="images/cloud1.svg" />
-        <img
-            class="clouds"
-            alt="cloud"
-            style="z-index: 6; transform: translate(0px, -2.33863px)"
-            src="images/cloud2.svg" />
-        <img
-            class="clouds"
-            alt="cloud"
-            style="z-index: 5; transform: translate(0px, -3.89772px)"
-            src="images/cloud3.svg" />
-        <img
-            class="clouds"
-            alt="cloud"
-            style="z-index: 6; transform: translate(0px, -3.89772px)"
-            src="images/cloud4.svg" />
-        <div class="night">
-            <div class="shooting_star">
-                <div class="shooting_star" />
-            </div>
-        </div>
-        <div class="night">
-            <div class="shooting_star">
-                <div class="shooting_star" />
-            </div>
-        </div>
-        <div class="night">
-            <div class="shooting_star">
-                <div class="shooting_star" />
-            </div>
-        </div>
-    </body>
+      </div>
+    </section>
+
+    <section id="about" class="section light-background">
+      <div class="container section-title">
+        <h2>About</h2>
+        <p>I’m a master’s student in the Butler Avian Ecology Lab at Texas A&amp;M University. I combine fieldwork, including bird banding and GPS tagging, with spatial analysis to understand how individual birds differ in their movements. Before my master’s, I led a Monitoring Avian Productivity and Survivorship (MAPS) field crew in Yosemite.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container section-title">
+        <h2>Contact</h2>
+        <p><a href="mailto:aerisclarkson@tamu.edu">aerisclarkson@tamu.edu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© Aeris Clarkson</p>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#hero" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    const menuToggle = document.querySelector('.header-toggle');
+    const siteHeader = document.querySelector('#header');
+
+    new MutationObserver(() => {
+      menuToggle.setAttribute('aria-expanded', siteHeader.classList.contains('header-show'));
+    }).observe(siteHeader, { attributes: true, attributeFilter: ['class'] });
+  </script>
+</body>
+
 </html>
