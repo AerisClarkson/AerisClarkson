@@ -22,25 +22,51 @@
       <a href="https://www.usgs.gov/labs/bird-banding-laboratory/science/why-we-band-birds">Why we band birds · USGS Bird Banding Laboratory</a>
     </section>
 
-    <section aria-labelledby="explore">
-      <h2 id="explore">Explore the banding records</h2>
-      <p>Select a county marker to filter the gallery. Markers indicate approximate county centers. The number shows how many records match the current species and season filters.</p>
+<section aria-labelledby="explore">
+  <h2 id="explore">Explore the banding records</h2>
+  <p>Select a county to zoom in and reveal its birds. Markers show approximate county centers and the number of records matching the species and season filters.</p>
+
+  <div class="explorer">
+    <div>
       <div class="map" id="map" aria-label="Texas county map">
-        <img src="assets/hummingbirds/texas-counties.svg" width="600" height="640" alt="County boundaries in central and eastern Texas">
+        <div class="map-scene" id="map-scene">
+          <img src="assets/hummingbirds/texas-counties.svg"
+               width="600" height="640"
+               alt="County boundaries in central and eastern Texas">
+        </div>
       </div>
       <p><small>County boundaries from <a href="https://github.com/plotly/datasets/blob/master/geojson-counties-fips.json">Plotly’s county GeoJSON</a>.</small></p>
+    </div>
 
+    <div class="gallery-panel">
       <h3 id="gallery-title" tabindex="-1">Bird gallery</h3>
+
       <div class="filters">
-        <label>Species <select id="species"><option value="">All species</option></select></label>
-        <label>Season <select id="season"><option value="">All seasons</option></select></label>
-        <label>County <select id="county"><option value="">All counties</option></select></label>
+        <label>Species
+          <select id="species"><option value="">All species</option></select>
+        </label>
+        <label>Season
+          <select id="season"><option value="">All seasons</option></select>
+        </label>
+        <label>County
+          <select id="county"><option value="">Choose a county</option></select>
+        </label>
       </div>
-      <p>Season labels group records from August through July.</p>
+
+      <p><small>Season labels group records from August through July.</small></p>
+
+      <div class="gallery-actions">
+        <button type="button" id="show-all">Show all birds</button>
+        <button type="button" id="reset-map" hidden>Reset map</button>
+      </div>
+
       <p id="status" role="status">Loading banding records…</p>
       <div class="gallery" id="gallery"></div>
-      <noscript><p>Enable JavaScript to use the filters and open the bird profiles.</p></noscript>
-    </section>
+    </div>
+  </div>
+
+  <noscript><p>Enable JavaScript to use the filters and open the bird profiles.</p></noscript>
+</section>
 
     <section class="panel" aria-labelledby="faq">
       <h2 id="faq">Frequently asked questions</h2>
