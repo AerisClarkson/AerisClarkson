@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wintering Hummingbirds | Aeris Clarkson</title>
+  <link rel="stylesheet" href="assets/hummingbirds/page.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Aeris Clarkson</a>
+    <a href="index.html#research">Research</a>
+    <a href="wintering-hummingbirds.html" aria-current="page">Wintering Hummingbirds</a>
+  </nav>
+  <main>
+    <h1>Wintering Hummingbirds</h1>
+    <p>I band hummingbirds encountered in Texas during the winter and track unusual records from other times of year. This project includes all species in my wintering and vagrant banding log. Explore the records by county or open an individual profile to see its photos and encounter history.</p>
+
+    <section class="panel" aria-labelledby="why">
+      <h2 id="why">Why band hummingbirds?</h2>
+      <p>A uniquely numbered band lets researchers recognize an individual if it is encountered again. Recaptures can show whether a bird returns to the same area or turns up somewhere new. Banding records also let us compare where and when birds of different species, ages, and sexes are encountered.</p>
+      <a href="https://www.usgs.gov/labs/bird-banding-laboratory/science/why-we-band-birds">Why we band birds · USGS Bird Banding Laboratory</a>
+    </section>
+
+    <section aria-labelledby="explore">
+      <h2 id="explore">Explore the banding records</h2>
+      <p>Select a county marker to filter the gallery. Markers indicate approximate county centers. The number shows how many records match the current species and season filters.</p>
+      <div class="map" id="map" aria-label="Texas county map">
+        <img src="assets/hummingbirds/texas-counties.svg" width="600" height="640" alt="County boundaries in central and eastern Texas">
+      </div>
+      <p><small>County boundaries from <a href="https://github.com/plotly/datasets/blob/master/geojson-counties-fips.json">Plotly’s county GeoJSON</a>.</small></p>
+
+      <h3 id="gallery-title" tabindex="-1">Bird gallery</h3>
+      <div class="filters">
+        <label>Species <select id="species"><option value="">All species</option></select></label>
+        <label>Season <select id="season"><option value="">All seasons</option></select></label>
+        <label>County <select id="county"><option value="">All counties</option></select></label>
+      </div>
+      <p>Season labels group records from August through July.</p>
+      <p id="status" role="status">Loading banding records…</p>
+      <div class="gallery" id="gallery"></div>
+      <noscript><p>Enable JavaScript to use the filters and open the bird profiles.</p></noscript>
+    </section>
+
+    <section class="panel" aria-labelledby="faq">
+      <h2 id="faq">Frequently asked questions</h2>
+
+      <details>
+        <summary>Which species have you documented?</summary>
+        <p>The current log includes five species: Allen’s, Black-chinned, Broad-tailed, Ruby-throated, and Rufous Hummingbirds. The gallery shows which counties and dates each species was recorded in.</p>
+      </details>
+
+      <details>
+        <summary>Why are some encounters outside winter?</summary>
+        <p>The gallery includes the full wintering and vagrant project log. That includes unusual encounters outside winter, so check the date on each bird’s profile.</p>
+      </details>
+
+      <details>
+        <summary>Does each marker show a feeder location?</summary>
+        <p>Each marker represents a county. The public map uses approximate county centers to protect homeowners’ privacy.</p>
+      </details>
+
+      <details>
+        <summary>Do these records show every hummingbird in each county?</summary>
+        <p>These are encounters from this banding project. The counts reflect where we sampled and which individuals we encountered.</p>
+      </details>
+
+      <details>
+        <summary>What if I see a hummingbird in winter?</summary>
+        <p>Make a note of the date and county, and take a photo if you can. Those details are a useful starting point when sharing an observation.</p>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="profile" aria-labelledby="profile-title">
+    <form method="dialog"><button>Close profile</button></form>
+    <h2 id="profile-title"></h2>
+    <p id="profile-details"></p>
+    <p id="profile-story"></p>
+    <div id="profile-photos" class="photos"></div>
+  </dialog>
+
+  <script src="assets/hummingbirds/records.js"></script>
+  <script src="assets/hummingbirds/page.js"></script>
+</body>
+</html>
