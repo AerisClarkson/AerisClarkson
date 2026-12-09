@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Aeris Clarkson | Avian Movement Ecology</title>
-  <meta name="description" content="Aeris Clarkson studies winter movements of American Oystercatchers and hummingbird migration and demography at Texas A&amp;M University.">
+  <meta name="description" content="Aeris Clarkson studies winter movements of American Oystercatchers and wintering hummingbird demography at Texas A&amp;M University.">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -16,23 +16,23 @@
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!--
+    Template: iPortfolio by BootstrapMade
+    https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+    License: https://bootstrapmade.com/license/
+  -->
   <style>
     :root {
-      --heading-color: #1b3834;
-      --accent-color: #25675c;
+      color-scheme: dark;
+      --background-color: #000;
+      --default-color: #e0e9f4;
+      --heading-color: #f3f7ff;
+      --accent-color: #8acaff;
+      --contrast-color: #061220;
+      --surface-color: #0d1a2a;
     }
 
     .portfolio-container {
@@ -42,8 +42,8 @@
     }
 
     .site-header {
-      background: #fff;
-      border-bottom: 1px solid #dde6e2;
+      background: var(--background-color);
+      border-bottom: 1px solid #273f58;
     }
 
     .site-header .portfolio-container,
@@ -70,7 +70,7 @@
     }
 
     .intro {
-      background: #eef4ef;
+      background: #091524;
       padding-block: clamp(2rem, 5vw, 4rem);
     }
 
@@ -94,14 +94,14 @@
 
     .research-button {
       background: var(--accent-color);
-      color: #fff;
+      color: var(--contrast-color);
       font-weight: 600;
     }
 
     .research-button:hover,
     .research-button:focus-visible {
-      background: #1b3834;
-      color: #fff;
+      background: #b4deff;
+      color: var(--contrast-color);
     }
 
     .field-photo {
@@ -122,7 +122,7 @@
     }
 
     .featured-project {
-      background: #f2f6f3;
+      background: var(--surface-color);
       border-inline-start: .25rem solid var(--accent-color);
       border-radius: .5rem;
       padding: clamp(1.25rem, 4vw, 2.5rem);
@@ -133,15 +133,17 @@
       max-width: 68ch;
     }
 
-    .related-project {
-      border: 1px solid #dde6e2;
-      border-radius: .5rem;
-      padding: clamp(1rem, 3vw, 1.5rem);
-      height: 100%;
+    .research-projects {
+      display: grid;
+      gap: 1rem;
     }
 
-    .related-project h3 {
-      font-size: 1.3rem;
+    .featured-project > :last-child {
+      margin-bottom: 0;
+    }
+
+    #about {
+      background: #091524;
     }
 
     .about-photo {
@@ -189,40 +191,35 @@
     <section id="research" class="portfolio-section" aria-labelledby="research-title">
       <div class="portfolio-container">
         <h2 id="research-title" class="mb-4">Research</h2>
-        <article class="featured-project mb-4">
-          <h3>Winter movements of American Oystercatchers</h3>
-          <p class="mb-0">Where do American Oystercatchers go after breeding, and which areas do they use through the winter? I use GPS transmitters to follow individual birds along the Texas coast and compare how their movements and space use vary. These tracks can help identify wintering areas for future monitoring and conservation.</p>
-        </article>
 
-        <div class="row g-4">
-          <div class="col-lg-4">
-            <article class="related-project">
-              <h3>Day and night during the breeding season</h3>
-              <p>I also use GPS tracking to compare daytime and nighttime home ranges of breeding American Oystercatchers and to see how that overlap varies among individuals.</p>
-              <a href="https://wilsonsociety.org/awards/student-presentation-awards/lynds-jones-prize/">2026 Lynds Jones Prize</a>
-            </article>
-          </div>
+        <div class="research-projects">
+          <article class="featured-project">
+            <h3>Winter movements of American Oystercatchers</h3>
+            <p class="mb-0">Where do American Oystercatchers go after breeding, and which areas do they use through the winter? I use GPS transmitters to follow individual birds along the Texas coast and compare how their movements and space use vary. These tracks can help identify wintering areas for future monitoring and conservation.</p>
+          </article>
 
-          <div class="col-lg-4">
-            <article class="related-project">
-              <h3>Hummingbird migration and wintering ecology</h3>
-              <p>I use banding records to study when Ruby-throated Hummingbirds pass through Gulf Coast sites in fall and how the age and sex composition of wintering Rufous Hummingbirds varies across the eastern United States.</p>
-              <a href="https://artsci.tamu.edu/biology/updates/beyond-the-backyard.html">Read about the Rufous Hummingbird study</a>
-            </article>
-          </div>
+          <article class="featured-project">
+            <h3>Day and night during the breeding season</h3>
+            <p>I also use GPS tracking to compare daytime and nighttime home ranges of breeding American Oystercatchers and to see how that overlap varies among individuals.</p>
+            <a href="https://wilsonsociety.org/awards/student-presentation-awards/lynds-jones-prize/">2026 Lynds Jones Prize</a>
+          </article>
 
-          <div class="col-lg-4">
-            <article class="related-project">
-              <h3>Easterwood Banding Station</h3>
-              <p>I coordinate bird banding at Texas A&amp;M’s Ecology &amp; Natural Resources Teaching Area. We use capture and recapture records to study how long birds stay and which individuals return. I also train students in field methods and mentor their research projects.</p>
-              <a href="https://butlerbirdlab.github.io/banding-station.html">Visit the Easterwood Banding Station</a>
-            </article>
-          </div>
+          <article class="featured-project">
+            <h3>Wintering hummingbird ecology</h3>
+            <p>I use banding records to study how the age and sex composition of wintering Rufous Hummingbirds varies across the eastern United States.</p>
+            <a href="https://artsci.tamu.edu/biology/updates/beyond-the-backyard.html">Read about the Rufous Hummingbird study</a>
+          </article>
+
+          <article class="featured-project">
+            <h3>Easterwood Banding Station</h3>
+            <p>I coordinate bird banding at Texas A&amp;M’s Ecology &amp; Natural Resources Teaching Area. We use capture and recapture records to study how long birds stay and which individuals return. I also train students in field methods and mentor their research projects.</p>
+            <a href="https://butlerbirdlab.github.io/banding-station.html">Visit the Easterwood Banding Station</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="about" class="portfolio-section light-background" aria-labelledby="about-title">
+    <section id="about" class="portfolio-section" aria-labelledby="about-title">
       <div class="portfolio-container">
         <div class="row align-items-center gy-4 gx-lg-5">
           <div class="col-md-8">
@@ -244,7 +241,7 @@
     </section>
   </main>
 
-  <footer class="footer light-background">
+  <footer class="footer">
     <div class="portfolio-container">
       <div class="copyright text-center">
         <p>© Aeris Clarkson</p>
