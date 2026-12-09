@@ -159,9 +159,9 @@ const hummingbirdRecords = [
     "sex": "F",
     "season": "2026–2027",
     "photos": [
+      "bird-14-3.webp",
       "bird-14-1.webp",
       "bird-14-2.webp",
-      "bird-14-3.webp",
       "bird-14-4.webp",
       "bird-14-5.webp",
       "bird-14-6.webp"
@@ -176,8 +176,8 @@ const hummingbirdRecords = [
     "sex": "F",
     "season": "2026–2027",
     "photos": [
-      "bird-15-1.webp",
-      "bird-15-2.webp"
+      "bird-15-2.webp",
+      "bird-15-1.webp"
     ],
     "story": ""
   },
@@ -189,10 +189,10 @@ const hummingbirdRecords = [
     "sex": "M",
     "season": "2026–2027",
     "photos": [
+      "bird-16-4.webp",
       "bird-16-1.webp",
       "bird-16-2.webp",
-      "bird-16-3.webp",
-      "bird-16-4.webp"
+      "bird-16-3.webp"
     ],
     "story": ""
   },
@@ -230,9 +230,9 @@ const hummingbirdRecords = [
     "sex": "M",
     "season": "2026–2027",
     "photos": [
+      "bird-19-3.webp",
       "bird-19-1.webp",
-      "bird-19-2.webp",
-      "bird-19-3.webp"
+      "bird-19-2.webp"
     ],
     "story": ""
   },
@@ -274,11 +274,11 @@ const hummingbirdRecords = [
     "sex": "M",
     "season": "2026–2027",
     "photos": [
+      "bird-22-5.webp",
       "bird-22-1.webp",
       "bird-22-2.webp",
       "bird-22-3.webp",
-      "bird-22-4.webp",
-      "bird-22-5.webp"
+      "bird-22-4.webp"
     ],
     "story": ""
   },
@@ -290,8 +290,8 @@ const hummingbirdRecords = [
     "sex": "F",
     "season": "2026–2027",
     "photos": [
-      "bird-23-1.webp",
-      "bird-23-2.webp"
+      "bird-23-2.webp",
+      "bird-23-1.webp"
     ],
     "story": ""
   },

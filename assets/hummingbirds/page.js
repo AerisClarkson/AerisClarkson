@@ -3,6 +3,10 @@ const [species, season, county] = ["species", "season", "county"].map(element);
 const records = typeof hummingbirdRecords === "undefined" ? [] : hummingbirdRecords;
 const counties = typeof hummingbirdCounties === "undefined" ? {} : hummingbirdCounties;
 const profile = element("profile");
+const scene = element("map-scene");
+const showAllButton = element("show-all");
+const resetButton = element("reset-map");
+let showAll = false;
 const ages = { HY: "Hatch year", AHY: "After hatch year", SY: "Second year", ASY: "After second year" };
 const formatDate = date => new Date(date + "T00:00:00Z").toLocaleDateString("en-US", {
   year: "numeric", month: "short", day: "numeric", timeZone: "UTC"
@@ -11,8 +15,25 @@ const formatDate = date => new Date(date + "T00:00:00Z").toLocaleDateString("en-
 for (const filter of [species, season, county]) {
   const values = [...new Set(records.map(bird => bird[filter.id]))].sort();
   for (const value of values) filter.add(new Option(value, value));
-  filter.addEventListener("change", render);
+  filter.addEventListener("change", () => {
+    if (filter === county) showAll = false;
+    render();
+  });
 }
+
+showAllButton.addEventListener("click", () => {
+  county.value = "";
+  showAll = true;
+  render();
+  element("gallery-title").focus({ preventScroll: true });
+});
+
+resetButton.addEventListener("click", () => {
+  county.value = "";
+  showAll = false;
+  render();
+  showAllButton.focus({ preventScroll: true });
+});
 
 function photo(filename, alt) {
   const image = document.createElement("img");
@@ -38,10 +59,20 @@ function render() {
   const matching = records.filter(bird =>
     (!species.value || bird.species === species.value) && (!season.value || bird.season === season.value)
   );
-  element("map").querySelectorAll(".marker").forEach(marker => marker.remove());
+  const selected = county.value;
+  const center = counties[selected];
+  scene.classList.toggle("is-zoomed", Boolean(center));
+  if (center) {
+    scene.style.setProperty("--map-x", -center[0] + "%");
+    scene.style.setProperty("--map-y", -center[1] + "%");
+  }
+  resetButton.hidden = !selected && !showAll;
+  element("gallery-title").textContent = selected ? selected + " County birds" : "Bird gallery";
+
+  scene.querySelectorAll(".marker").forEach(marker => marker.remove());
   for (const [name, [x, y]] of Object.entries(counties)) {
     const count = matching.filter(bird => bird.county === name).length;
-    if (!count) continue;
+    if ((!count && name !== selected) || (selected && name !== selected)) continue;
     const marker = document.createElement("button");
     marker.className = "marker";
     marker.style.left = x + "%";
@@ -52,16 +83,21 @@ function render() {
     marker.setAttribute("aria-pressed", String(county.value === name));
     marker.addEventListener("click", () => {
       county.value = county.value === name ? "" : name;
+      showAll = false;
       render();
-      element("gallery-title").focus();
+      element("gallery-title").focus({ preventScroll: matchMedia("(min-width: 52rem)").matches });
     });
-    element("map").append(marker);
+    scene.append(marker);
   }
 
-  const visible = matching.filter(bird => !county.value || bird.county === county.value);
+  const visible = selected
+    ? matching.filter(bird => bird.county === selected)
+    : showAll ? matching : [];
   element("status").textContent = !records.length
     ? "The banding records could not be loaded."
-    : visible.length + (visible.length === 1 ? " record" : " records") + (county.value ? " in " + county.value + " County" : "");
+    : selected || showAll
+      ? visible.length + (visible.length === 1 ? " record" : " records") + (selected ? " in " + selected + " County" : "")
+      : "Choose a county on the map or select Show all birds.";
   element("gallery").replaceChildren(...visible.map(bird => {
     const card = document.createElement("button");
     card.className = "card";
