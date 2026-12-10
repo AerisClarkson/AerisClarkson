@@ -90,9 +90,10 @@ function render() {
     scene.append(marker);
   }
 
-  const visible = selected
-    ? matching.filter(bird => bird.county === selected)
-    : showAll ? matching : [];
+ const visible = (selected
+  ? matching.filter(bird => bird.county === selected)
+  : showAll ? matching : []
+).toSorted((a, b) => Number(b.photos.length > 0) - Number(a.photos.length > 0));
   element("status").textContent = !records.length
     ? "The banding records could not be loaded."
     : selected || showAll
