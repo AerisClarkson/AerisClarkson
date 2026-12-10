@@ -23,7 +23,12 @@ section { margin-block: 2.5rem; }
 }
 .gallery-panel { min-width: 0; }
 .gallery-panel h3 { margin-top: 0; }
-.gallery-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.gallery-actions {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+  margin-top: .75rem;
+}
 .gallery-actions button { padding: .35rem .65rem; }
 .map img { width: 100%; height: auto; display: block; }
 .marker { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; width: clamp(1.35rem, 5vw, 2rem); height: clamp(1.35rem, 5vw, 2rem); padding: 0; }
